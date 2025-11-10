@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "patch-package": "^8.0.1"
+  },
+  "dependencies": {
+    "vite-plugin-vuetify": "^2.1.2",
+    "vuetify": "^3.10.9"
+  }
+}
